@@ -44,8 +44,8 @@ const MessageSection = () => {
         const revealTl = gsap.timeline({
           delay: 1,
           scrollTrigger:{
-            trigger: "msg-text-scroll",
-            start: "top top",
+            trigger: ".message-content",
+            start: "top 20%",
           }
         })
 
