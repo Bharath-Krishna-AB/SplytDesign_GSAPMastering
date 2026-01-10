@@ -5,6 +5,7 @@ import HeroSection from './sections/HeroSection'
 import { ScrollTrigger } from 'gsap/all'
 import gsap from 'gsap'
 import MessageSection from './sections/MessageSection'
+import FlavorSection from './sections/FlavorSection'
 
 
 gsap.registerPlugin(ScrollTrigger)
@@ -15,6 +16,7 @@ const App = () => {
       <NavBar/>
       <HeroSection/>
       <MessageSection/>
+      <FlavorSection/>
     </main>
   )
 }
